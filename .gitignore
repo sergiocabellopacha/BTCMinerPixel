@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+/app/build/
+/app/.cxx/
+/app/src/main/cpp/test/host_test
+/app/src/main/cpp/test/host_test.exe

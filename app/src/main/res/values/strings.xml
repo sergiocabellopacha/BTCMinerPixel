@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BTC Miner Pixel</string>
+    <string name="widget_name">Minero BTC</string>
+    <string name="widget_description">Hashrate, estado, temperatura y shares o pares, con botón de iniciar/detener.</string>
+</resources>
